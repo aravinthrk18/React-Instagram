@@ -1,0 +1,270 @@
+.w-20{
+  width: 20;
+}
+.w-30{
+  width: 30%;
+}
+.logo-text{
+  width: 200px;
+}
+.bi{
+  margin-right: 10px;
+}
+.story{
+  height:100px;
+}
+/* ================= SIDEBAR FIXED ================= */
+.sidebar-container {
+  width: 250px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+  margin-left: 250px;        /* push next to sidebar */
+  display: flex;
+  padding: 30px 40px;
+  gap: 50px;                 /* space between feed & suggestions */
+}
+
+/* ================= FEED SECTION ================= */
+.feed-section {
+  width: 600px;      /* INCREASED FEED WIDTH */
+  margin-right: 40px;
+  margin-left: 60px; /* More spacing from sidebar */
+}
+
+
+
+/* ================= SUGGESTIONS SECTION ================= */
+.suggest-section {
+  width: 200px;     /* SMALLER suggestion panel */
+  position: sticky;
+  top: 20px;
+}
+
+
+/* ================= POST STYLES ================= */
+.posts-wrapper {
+  width: 100%;
+}
+
+.post-card {
+  width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+
+/* profile */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.profile-pic {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.profile-name{
+  margin: left 0px;
+}
+
+/* post image equal size */
+.post-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* icons */
+.post-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.caption {
+  color: #333;
+}
+/* MAIN suggestion box */
+.suggest-box {
+  width: 280px;
+  padding: 10px;
+  margin-top: 0px;
+}
+
+/* Top Profile */
+.suggest-profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0px !important;  /* REMOVE SPACE */
+}
+.profile-info p,
+.profile-info b {
+  margin: 0;   /* remove default p & b margin */
+}
+
+
+.suggest-pic {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #777;
+}
+
+.switch-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* TITLE */
+.suggest-title {
+  color: #777;
+  font-weight: bold;
+  font-size: 14px;
+  margin: 20px 0 10px 0;
+}
+
+/* Suggest item row */
+.suggest-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.suggest-user  {
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.followed-by {
+  margin: 0;
+  font-size: 11px;
+  color: #777;
+}
+
+.follow-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+} 
+.suggest-section {
+  width: 320px;
+  padding: 10px;
+}
+
+.suggest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+.follow-btn {
+  background: transparent;
+  color: #0095f6;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.follow-btn.following {
+  color: #262626; /* black */
+}
+.story-pic{
+  width: 75px;
+  height: 75px;
+}
+.gradient-border {
+  width: 80px;               /* Outer ring size */
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #ff00ff,
+    #ff6600,
+    #ffcc00
+  );                        /* Instagram gradient ring */
+  padding: 3px;             /* Space for the ring */
+}
+
+/* Full page container */
+.story-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* 🔵 BLURRED BACKGROUND IMAGE */
+.story-blur-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(25px) brightness(0.6);
+    transform: scale(1.2);
+    z-index: 1;
+}
+
+/* 🔵 Main content area on top */
+.story-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Main story image */
+.story-main-img {
+    height: 90vh;
+    border-radius: 10px;
+}
+
+/* Arrows */
+.story-arrow {
+    font-size: 80px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.story-arrow:hover {
+    transform: scale(1.1);
+    color: #ddd;
+}
