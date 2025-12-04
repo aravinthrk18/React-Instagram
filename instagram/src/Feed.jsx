@@ -1,6 +1,6 @@
 import React from 'react'
-import Posts from './posts'
-import Stories from './stories'
+import Posts from './Posts'
+import Stories from './Stories'
 function Feed() {
   return (
     <>
