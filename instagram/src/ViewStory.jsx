@@ -7,7 +7,7 @@ function ViewStory() {
     const navigate = useNavigate();
 
     useEffect(() => {
-        fetch(`http://localhost:3003/stories/${id}`)
+        fetch(`https://instagram-backend-iuaz.onrender.com/stories/${id}`)
             .then((data) => data.json())
             .then((data) => setStory(data))
             .catch((err) => console.log(err));

@@ -5,11 +5,11 @@ function Suggestions() {
   const [suggestions, setSuggestions] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3003/profile")
+    fetch("https://instagram-backend-iuaz.onrender.com/profile")
       .then((res) => res.json())
       .then((data) => setProfile(data));
 
-    fetch("http://localhost:3003/suggestions")
+    fetch("https://instagram-backend-iuaz.onrender.com/suggestions")
       .then((res) => res.json())
       .then((data) => {
         // Add follow state to every suggestion

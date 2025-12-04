@@ -5,13 +5,13 @@ function Posts() {
   const [posts, setPosts] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:3003/posts')
+    fetch('https://instagram-backend-iuaz.onrender.com/posts')
       .then(res => res.json())
       .then(data => setPosts(data))
       .catch(err => console.log(err));
   }, []);
 
-  // Posts.jsx
+  
 return (
   <div className="posts-wrapper">
     {posts.map(post => (

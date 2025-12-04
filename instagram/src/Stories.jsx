@@ -8,7 +8,7 @@ function Stories() {
   let tot=0;
 
   useEffect(() => {
-    fetch('http://localhost:3003/stories')
+    fetch('https://instagram-backend-iuaz.onrender.com/stories')
       .then(res => res.json())           
       .then(data => setStories(data))
       .catch(err => console.log(err));
@@ -19,7 +19,7 @@ function Stories() {
      <div className='d-none'>{tot=stories.length} </div> 
       {stories.length > 0 ? (
         stories.map((story) => (
-          <div key={story.id} className='mx-1'onClick={()=>{navigate(`http://localhost:5173/story/${story.id}/${tot}`)}}>
+          <div key={story.id} className='mx-1'onClick={() => navigate(`/story/${story.id}/${tot}`)}>
 
             <div className='gradient-border'>
             <img 
